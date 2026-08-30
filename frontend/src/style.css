@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f2f6fb; color: #1b263b; }
+.container { max-width: 900px; margin: 0 auto; padding: 32px 18px; } h1 { margin-bottom: 6px; color: #126149; } .subtitle { color: #52616b; }
+.card { background: white; border-radius: 10px; padding: 20px; margin-top: 20px; box-shadow: 0 2px 8px #14213d18; }.toolbar, .heading { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 20px; }.heading { justify-content: space-between; margin-top: 0; }.heading h2 { margin: 0; }
+form, .actions, .row { display: flex; gap: 10px; flex-wrap: wrap; } input, select, button { padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 14px; } input { flex: 1 1 140px; }
+.operator-buttons { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+button { cursor: pointer; background: #126149; color: white; border-color: #126149; } button:hover { background: #0b4936; } button.danger { background: #b42318; border-color: #b42318; }
+.student { border-left: 4px solid #30a46c; padding: 12px; margin: 10px 0; background: #f8fafc; line-height: 1.8; }.badge { background: #d1fae5; color: #065f46; padding: 3px 8px; border-radius: 999px; font-size: 12px; }.success { color: #087443; }.error { color: #b42318; }
+@media (max-width: 600px) { .container { padding: 18px 12px; } button { width: 100%; } }
